@@ -1,4 +1,4 @@
-from linear_algebra import dot
+from linear_algebraaa import dot
 
 def funcao_degrau(x):
     return 1 if x>= 0 else 0

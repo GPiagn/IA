@@ -1,4 +1,4 @@
-from linear_algebra import dot
+from linear_algebraaa import dot
 import matplotlib.pyplot as plt
 import numpy as np
 import math #pg 56 - Summerfiel

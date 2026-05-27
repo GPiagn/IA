@@ -1,4 +1,4 @@
-from linear_algebra import dot
+from linear_algebraaa import dot
 import math
 
 def funcao_sigmoid(t):

@@ -1,4 +1,4 @@
-from linear_algebra import dot
+from linear_algebraaa import dot
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
